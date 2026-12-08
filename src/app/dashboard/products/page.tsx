@@ -9,7 +9,7 @@ import { useDebounce } from "@/hooks/useDebounce";
 import { useProducts, useToggleStock, useDeleteProduct } from "@/hooks/useProducts";
 import { ProductRow } from "./ProductRow";
 
-const PAGE_SIZE = 10;
+const PAGE_SIZE = 10; 
 const COLUMNS = ["PRODUCT", "BRAND", "CATEGORY", "PRICE", "STOCK STATUS"];
 
 function SkeletonRows() {
@@ -48,7 +48,7 @@ export default function ProductsPage() {
 
   const handleSearch = (value: string) => {
     setSearchQuery(value);
-    setPage(1); // a new search always starts at page 1
+    setPage(1);
   };
 
   const handleDelete = (id: string, name: string) => {
